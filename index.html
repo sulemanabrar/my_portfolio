@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Suleman Abrar — Senior Flutter Developer &amp; Mobile Architect</title>
+  <meta name="description" content="Senior Flutter Developer and mobile architect based in Riyadh. Builder of My Laundry App, a four-app laundry marketplace, plus 4.5+ years shipping production apps with Flutter, Riverpod, Clean Architecture and Laravel.">
+  <meta name="author" content="Suleman Abrar">
+  <meta name="theme-color" content="#050505">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Suleman Abrar — Senior Flutter Developer">
+  <meta property="og:description" content="Mobile products that scale. Flutter, Clean Architecture, real-time systems and full-stack delivery.">
+  <meta property="og:image" content="assets/img/og-image.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Suleman Abrar — Senior Flutter Developer">
+  <meta name="twitter:description" content="Mobile products that scale. Flutter, Clean Architecture, real-time systems and full-stack delivery.">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap">
+
+  <link rel="preload" as="image" href="assets/img/hero-poster.svg">
+  <link rel="stylesheet" href="assets/css/styles.css">
+
+  <!-- Enable JS-only animation states before first paint -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Suleman Abrar",
+    "jobTitle": "Senior Flutter Developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
+    "email": "mailto:sulemanabrar.dev@gmail.com",
+    "sameAs": [
+      "https://github.com/sulemanabrar",
+      "https://www.linkedin.com/in/sulemanabrar"
+    ],
+    "knowsAbout": ["Flutter", "Dart", "Riverpod", "Bloc", "Clean Architecture", "Laravel", "Firebase", "Mobile Architecture"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav" data-nav>
+    <div class="container nav__inner">
+      <a href="#top" class="logo" aria-label="Suleman Abrar — home">
+        <span class="logo__mark" aria-hidden="true">SA</span>
+        <span class="logo__text">Suleman Abrar</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a href="#contact" class="btn btn--accent btn--sm nav__cta">Let’s Talk</a>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" data-burger>
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav class="container mobile-menu__inner" aria-label="Mobile">
+      <a href="#about" style="--i:0">About</a>
+      <a href="#services" style="--i:1">Services</a>
+      <a href="#work" style="--i:2">Work</a>
+      <a href="#experience" style="--i:3">Experience</a>
+      <a href="#faq" style="--i:4">FAQ</a>
+      <a href="#contact" class="btn btn--accent mobile-menu__cta" style="--i:5">Let’s Talk</a>
+    </nav>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__media" data-parallax="0.25" aria-hidden="true">
+        <canvas class="hero__canvas" data-flowfield></canvas>
+        <!-- Drop optimized hero.webm / hero.mp4 (≈ 1920×1080, < 4 MB, no audio) into assets/video/ -->
+        <video class="hero__video" data-hero-video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.svg">
+          <source src="assets/video/hero.webm" type="video/webm">
+          <source src="assets/video/hero.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+
+      <div class="container hero__content" data-parallax-content>
+        <p class="pill reveal" style="--d:.1s">
+          <span class="pill__dot" aria-hidden="true"></span>
+          Available for senior &amp; lead mobile roles
+        </p>
+
+        <h1 class="hero__title" id="hero-title" data-split>
+          Mobile products,<br>
+          built to <em class="accent">scale.</em>
+        </h1>
+
+        <div class="hero__bottom">
+          <p class="hero__lead reveal" style="--d:.55s">
+            I’m Suleman — a Senior Flutter Developer and mobile architect. I design, build and ship production apps for marketplaces, fintech and community platforms. Right now that’s a four-app laundry marketplace for Saudi Arabia, from the first pixel to the backend API.
+          </p>
+          <div class="hero__ctas reveal" style="--d:.7s">
+            <a href="#work" class="btn btn--light btn--lg">
+              View My Work
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            </a>
+            <a href="#contact" class="btn btn--accent btn--lg">Hire Me</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__meta container" aria-hidden="true">
+        <span>Riyadh, KSA — Open to relocation</span>
+        <span class="scroll-cue">Scroll <i></i></span>
+      </div>
+    </section>
+
+    <!-- ============ TECH MARQUEE ============ -->
+    <div class="marquee" aria-label="Technologies">
+      <div class="marquee__track">
+        <ul>
+          <li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Bloc</li><li>Clean Architecture</li><li>Firebase</li><li>Laravel</li><li>WebSockets</li><li>Google Maps</li><li>Redis</li>
+        </ul>
+        <ul aria-hidden="true">
+          <li>Flutter</li><li>Dart</li><li>Riverpod</li><li>Bloc</li><li>Clean Architecture</li><li>Firebase</li><li>Laravel</li><li>WebSockets</li><li>Google Maps</li><li>Redis</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div>
+          <p class="eyebrow reveal">01 — About</p>
+          <h2 class="section-title reveal" id="about-title">Engineering apps people rely on <span class="muted">every single day.</span></h2>
+        </div>
+        <div class="about__body">
+          <p class="lead reveal">For over 4.5 years I’ve shipped cross-platform mobile apps for customers, drivers, laundry owners, residents and gatekeepers. These are products where a missed notification or a wrong balance is a real problem.</p>
+          <p class="reveal">My edge is owning the full picture. I architect Flutter apps with Riverpod and Clean Architecture, and I build the Laravel APIs behind them — real-time order tracking, multi-role authorization, wallet and payout engines, and bilingual English/Arabic experiences for the GCC market.</p>
+          <dl class="facts reveal">
+            <div><dt>Based in</dt><dd>Riyadh, Saudi Arabia</dd></div>
+            <div><dt>Focus</dt><dd>Flutter &amp; mobile architecture</dd></div>
+            <div><dt>Languages</dt><dd>English, Urdu</dd></div>
+            <div><dt>Education</dt><dd>BS Computer Science</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section services" id="services" aria-labelledby="services-title">
+      <div class="bg-orb bg-orb--left" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">02 — Services</p>
+          <h2 class="section-title reveal" id="services-title">What I bring to <span class="muted">your team.</span></h2>
+        </div>
+
+        <ul class="cards cards--3" role="list">
+          <li class="card glow-card reveal">
+            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+            <h3>Flutter App Development</h3>
+            <p>Pixel-accurate, responsive Android and iOS apps from a single codebase, built with Riverpod, Bloc, Provider or GetX.</p>
+          </li>
+          <li class="card glow-card reveal" style="--d:.08s">
+            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l9 5-9 5-9-5 9-5z"/><path d="M3 12l9 5 9-5"/><path d="M3 17l9 5 9-5"/></svg></span>
+            <h3>Mobile Architecture</h3>
+            <p>Clean Architecture, MVVM and modular design with SOLID foundations, so the codebase is still easy to work on in year three.</p>
+          </li>
+          <li class="card glow-card reveal" style="--d:.16s">
+            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span>
+            <h3>Backend &amp; APIs</h3>
+            <p>Laravel REST APIs with Sanctum auth, Spatie RBAC, MySQL and Redis queues, designed hand-in-hand with the mobile client.</p>
+          </li>
+          <li class="card glow-card reveal">
+            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 1114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+            <h3>Real-time &amp; Location</h3>
+            <p>Live tracking over WebSockets, FCM push, Google Maps and geohash/H3-based dispatch for on-demand marketplaces.</p>
+          </li>
+          <li class="card glow-card reveal" style="--d:.08s">
+            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20M16 15h2"/></svg></span>
+            <h3>Wallets &amp; Payments</h3>
+            <p>Multi-wallet ledgers, fee holds, payout settlement, commissions and subscription billing that keep the numbers right.</p>
+          </li>
+          <li class="card glow-card reveal" style="--d:.16s">
+            <span class="card__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9S14.5 18.3 12 21c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span>
+            <h3>GCC Localization</h3>
+            <p>Bilingual English/Arabic apps and APIs with full RTL support, ready for users in Saudi Arabia and across the Gulf.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ WHY CHOOSE ME ============ -->
+    <section class="section why" aria-labelledby="why-title">
+      <div class="container why__grid">
+        <div class="why__intro">
+          <p class="eyebrow reveal">03 — Why work with me</p>
+          <h2 class="section-title reveal" id="why-title">One engineer, <span class="muted">the whole product.</span></h2>
+          <p class="reveal">Most mobile developers stop at the API contract. I design both sides of it, which means fewer hand-offs, faster iterations and features that work the first time they reach production.</p>
+          <a href="#contact" class="btn btn--ghost reveal">
+            Start a conversation
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <ol class="why__list" role="list">
+          <li class="reveal">
+            <span class="why__num">01</span>
+            <div><h3>Full-stack ownership</h3><p>Flutter front-ends and Laravel back-ends built in parallel, by someone who understands both.</p></div>
+          </li>
+          <li class="reveal">
+            <span class="why__num">02</span>
+            <div><h3>Production-proven</h3><p>Five live Google Play apps, with releases and store submissions handled end to end.</p></div>
+          </li>
+          <li class="reveal">
+            <span class="why__num">03</span>
+            <div><h3>Architecture first</h3><p>Multi-role, multi-tenant systems designed to grow without a rewrite.</p></div>
+          </li>
+          <li class="reveal">
+            <span class="why__num">04</span>
+            <div><h3>Built for the Gulf</h3><p>Based in Riyadh, with hands-on English/Arabic and Saudi-market product experience.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PROJECTS ============ -->
+    <section class="section work" id="work" aria-labelledby="work-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <div>
+            <p class="eyebrow reveal">04 — Featured work</p>
+            <h2 class="section-title reveal" id="work-title">Selected <span class="muted">projects.</span></h2>
+          </div>
+          <p class="section-head__aside reveal">Multi-role platforms that real users depend on, from a full laundry marketplace ecosystem to gated communities and on-demand services.</p>
+        </div>
+
+        <!-- ===== Case study: My Laundry App ecosystem ===== -->
+        <article class="case reveal" aria-labelledby="case-title">
+          <div class="case__head">
+            <div class="case__intro">
+              <p class="project__tag">Case study · On-demand marketplace · Saudi Arabia · 2023 — Present</p>
+              <h3 class="case__title" id="case-title">My Laundry App: <span class="muted">a full marketplace ecosystem.</span></h3>
+              <p>One platform that connects customers, laundries, freelance and company drivers, branch couriers and admins. It runs every order from pickup to payout. I build the Flutter apps and architected the Laravel backend behind them. That means four production-grade mobile apps, one API and an admin panel, all bilingual English/Arabic for the Saudi market.</p>
+              <p class="project__note">In active development · Pre-launch · Mohammed Saud Alhimali Establishment</p>
+            </div>
+            <dl class="case__metrics">
+              <div><dt>Flutter apps</dt><dd>4</dd></div>
+              <div><dt>Lines of Dart</dt><dd>100k+</dd></div>
+              <div><dt>Automated tests</dt><dd>1,200+</dd></div>
+              <div><dt>API &amp; panel routes</dt><dd>600+</dd></div>
+              <div><dt>Domain services</dt><dd>89</dd></div>
+              <div><dt>User roles</dt><dd>7</dd></div>
+            </dl>
+          </div>
+
+          <h4 class="case__sub">The app suite</h4>
+          <ul class="suite" role="list">
+            <li class="suite__item glow-card">
+              <div class="suite__top"><span class="suite__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><span class="suite__role">Customers</span></div>
+              <h5>Customer App</h5>
+              <p>Finds nearby laundries on Google Maps, builds a cart from each laundry’s menu, books pickup, delivery or round-trip orders, and tracks the driver live with an ETA. Includes in-app chat with voice notes, VAT invoices and ratings.</p>
+              <ul class="chips" role="list"><li>Riverpod</li><li>go_router</li><li>Dio + fpdart</li><li>Pusher</li><li>Maps</li><li>CallKit</li></ul>
+            </li>
+            <li class="suite__item glow-card">
+              <div class="suite__top"><span class="suite__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 16V8a2 2 0 012-2h9v10"/><path d="M14 9h4l3 3v4h-7"/><circle cx="7.5" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg></span><span class="suite__role">Drivers</span></div>
+              <h5>Driver App</h5>
+              <p>Order offers that expire, zone order lists, step-by-step pickup and delivery with live location updates, and document onboarding with Saudi plate validation. Drivers also get a wallet, withdrawals, payout accounts and earnings analytics.</p>
+              <ul class="chips" role="list"><li>Riverpod</li><li>Geolocator</li><li>Firestore</li><li>Crashlytics</li><li>Secure storage</li></ul>
+            </li>
+            <li class="suite__item glow-card">
+              <div class="suite__top"><span class="suite__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span class="suite__role">Laundry owners</span></div>
+              <h5>Partner App</h5>
+              <p>Laundries accept and process orders, manage menus, items and prices, set service timings, time slots and business hours, and review KPIs from the same dashboard formulas as the web panel. Sign-in uses email one-time codes.</p>
+              <ul class="chips" role="list"><li>Clean layers</li><li>Riverpod</li><li>Pusher</li><li>Pagination</li></ul>
+            </li>
+            <li class="suite__item glow-card">
+              <div class="suite__top"><span class="suite__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h5v5H4zM15 4h5v5h-5zM4 15h5v5H4z"/><path d="M15 15h2v2h-2zM19 19h1v1h-1zM15 19h1"/></svg></span><span class="suite__role">Branch couriers</span></div>
+              <h5>Branch Courier App</h5>
+              <p>In-house couriers manage assigned tasks, scan order QR codes at handover, update item counts, attach invoices and chat about an order with photo attachments.</p>
+              <ul class="chips" role="list"><li>QR scanning</li><li>Firebase</li><li>Riverpod</li></ul>
+            </li>
+            <li class="suite__item suite__item--wide glow-card">
+              <div class="suite__top"><span class="suite__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span><span class="suite__role">Platform &amp; admins</span></div>
+              <h5>Laravel API &amp; Admin Panel</h5>
+              <p>The backend behind all four apps: a role-scoped REST API, a server-rendered admin panel with a permission matrix, queued jobs, scheduled dispatch and expiry, and a static bilingual marketing site exported for Vercel.</p>
+              <ul class="chips" role="list"><li>Laravel 13</li><li>PHP 8.3</li><li>MySQL</li><li>Redis queues</li><li>Sanctum</li><li>Spatie RBAC</li><li>PHPUnit</li></ul>
+            </li>
+          </ul>
+
+          <h4 class="case__sub">Under the hood</h4>
+          <ul class="highlights" role="list">
+            <li><h5>Settlement engine</h5><p>Payment creates fee holds, and delivery releases them into six wallet types. Item commission, operation fees and delivery-company commission are split per order leg. Money math uses BigDecimal, never floats.</p></li>
+            <li><h5>Smart dispatch</h5><p>Geohash/H3 search for the nearest eligible driver, with offers that expire after 45 seconds, cooldowns, a safety net that re-dispatches stalled orders, and caps on how many orders a company driver can hold.</p></li>
+            <li><h5>Live ETA</h5><p>An arrival estimate is created when a driver accepts, refreshed from their live location at most once a minute, and shown to the customer in English or Arabic.</p></li>
+            <li><h5>Delivery pipelines</h5><p>The in-house fleet and outside delivery providers are fully separate systems, with per-trip records and an adapter layer ready for third-party couriers.</p></li>
+            <li><h5>Security by design</h5><p>Three layers of access control: route roles, IDs taken from the login token rather than the request, and per-record ownership checks. Delivery codes are locked after repeated wrong attempts, and no internal error ever reaches the client.</p></li>
+            <li><h5>Built for the Gulf</h5><p>Addresses stored in both English and Arabic, full Arabic (RTL) support in all four apps, Saudi plate and IBAN validation, and responses in the user’s language from every endpoint.</p></li>
+          </ul>
+        </article>
+
+        <h3 class="work__more reveal">More shipped work</h3>
+        <div class="projects">
+          <!-- Project 2 -->
+          <article class="project reveal">
+            <div class="project__visual" style="--accent:#7CF2C8" aria-hidden="true">
+              <div class="device device--back"><div class="device__screen"><span class="ui-bar"></span><span class="ui-grid"></span><span class="ui-row"></span></div></div>
+              <div class="device device--front"><div class="device__screen"><span class="ui-bar"></span><span class="ui-card"></span><span class="ui-row"></span><span class="ui-row ui-row--short"></span><span class="ui-row"></span><span class="ui-btn"></span></div></div>
+            </div>
+            <div class="project__info">
+              <p class="project__tag">Community management · 2022 — 2023</p>
+              <h3 class="project__title">Smart Gate — Society Management</h3>
+              <p>A multi-tenant society management system built from the ground up with six roles: resident, admin, super admin, gatekeeper, finance manager and family member. I built the Flutter apps and the Laravel backend in parallel and handled the Play Store releases.</p>
+              <ul class="chips" role="list"><li>Flutter</li><li>Laravel</li><li>RBAC</li><li>REST</li><li>Firebase</li></ul>
+              <div class="project__links">
+                <a href="https://play.google.com/store/apps/details?id=com.mia.smartgate" target="_blank" rel="noopener">Resident app <span aria-hidden="true">↗</span></a>
+                <a href="https://play.google.com/store/apps/details?id=com.mia.smargatesocietyadmin" target="_blank" rel="noopener">Admin app <span aria-hidden="true">↗</span></a>
+                <a href="https://play.google.com/store/apps/details?id=com.mia.gatekeeper" target="_blank" rel="noopener">Gatekeeper app <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project project--flip reveal">
+            <div class="project__visual" style="--accent:#F5E663" aria-hidden="true">
+              <div class="device device--back"><div class="device__screen"><span class="ui-bar"></span><span class="ui-card"></span><span class="ui-row"></span><span class="ui-row ui-row--short"></span></div></div>
+              <div class="device device--front"><div class="device__screen"><span class="ui-bar"></span><span class="ui-grid"></span><span class="ui-row"></span><span class="ui-btn"></span></div></div>
+            </div>
+            <div class="project__info">
+              <p class="project__tag">Two-sided marketplace · 2022</p>
+              <h3 class="project__title">Go Maids — On-demand Cleaning</h3>
+              <p>A two-sided on-demand cleaning marketplace with separate apps for service providers and customers. I built responsive Flutter UI, reusable components and Provider/Bloc state management for a live Play Store product.</p>
+              <ul class="chips" role="list"><li>Flutter</li><li>Bloc</li><li>Provider</li><li>REST</li></ul>
+              <div class="project__links">
+                <a href="https://play.google.com/store/apps/details?id=com.gomaids.serviceprovider" target="_blank" rel="noopener">Provider app <span aria-hidden="true">↗</span></a>
+                <a href="https://play.google.com/store/apps/details?id=com.tecrux.go_maids_service_taker" target="_blank" rel="noopener">Customer app <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section experience" id="experience" aria-labelledby="exp-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">05 — Experience</p>
+          <h2 class="section-title reveal" id="exp-title">Where I’ve <span class="muted">shipped.</span></h2>
+        </div>
+        <ol class="timeline" role="list">
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Dec 2023 — Present</span>
+            <div>
+              <h3>Full-Stack Developer <span class="muted">· Mohammed Saud Alhimali Establishment</span></h3>
+              <p class="timeline__place">Riyadh, Saudi Arabia</p>
+              <p>Building My Laundry App: four Flutter apps (customer, driver, partner and branch courier) and the production Laravel 13 API and admin panel behind them. Owned the settlement engine, real-time tracking, geohash dispatch, live ETA, subscriptions and bilingual localization, backed by 1,200+ automated tests.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Jul 2022 — Nov 2023</span>
+            <div>
+              <h3>Full-Stack Developer <span class="muted">· MIA Group of Companies</span></h3>
+              <p class="timeline__place">Islamabad, Pakistan</p>
+              <p>Co-developed a six-role, multi-tenant Society Management System in Flutter and Laravel and released three apps on Google Play.</p>
+            </div>
+          </li>
+          <li class="timeline__item reveal">
+            <span class="timeline__date">Feb 2022 — Jun 2022</span>
+            <div>
+              <h3>Android &amp; Flutter Developer <span class="muted">· Tecrux Global</span></h3>
+              <p class="timeline__place">Islamabad, Pakistan</p>
+              <p>Built cross-platform client apps with Provider and Bloc, reusable UI components and REST integrations, including the Go Maids marketplace.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PRINCIPLES (testimonial slot) ============ -->
+    <!--
+      Testimonials: when you have real quotes from managers or clients, replace each
+      .quote figure below with:
+      <figure class="quote glow-card reveal">
+        <blockquote><p>“Real quote here.”</p></blockquote>
+        <figcaption><strong>Name</strong><span>Role, Company</span></figcaption>
+      </figure>
+    -->
+    <section class="section principles" aria-labelledby="principles-title">
+      <div class="bg-orb bg-orb--right" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow reveal">06 — How I work</p>
+          <h2 class="section-title reveal" id="principles-title">Principles behind <span class="muted">every release.</span></h2>
+        </div>
+        <div class="quotes">
+          <figure class="quote glow-card reveal">
+            <blockquote><p>“If a feature isn’t reliable on a weak network in the real world, it isn’t finished.”</p></blockquote>
+            <figcaption><strong>Reliability</strong><span>Queued jobs, retries and offline-aware UI</span></figcaption>
+          </figure>
+          <figure class="quote glow-card reveal" style="--d:.08s">
+            <blockquote><p>“Good architecture is the kind the next developer can understand on day one.”</p></blockquote>
+            <figcaption><strong>Clarity</strong><span>Clean layers, typed models, small modules</span></figcaption>
+          </figure>
+          <figure class="quote glow-card reveal" style="--d:.16s">
+            <blockquote><p>“Money and permissions are never ‘probably right’. They are tested.”</p></blockquote>
+            <figcaption><strong>Correctness</strong><span>PHPUnit, Mockery and strict RBAC</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats" aria-label="Achievements">
+      <div class="container stats__grid">
+        <div class="stat reveal"><span class="stat__value"><span data-count="4.5" data-decimals="1">4.5</span>+</span><span class="stat__label">Years building production mobile apps</span></div>
+        <div class="stat reveal" style="--d:.08s"><span class="stat__value"><span data-count="5">5</span></span><span class="stat__label">Live apps on Google Play</span></div>
+        <div class="stat reveal" style="--d:.16s"><span class="stat__value"><span data-count="4">4</span></span><span class="stat__label">Flutter apps in one marketplace ecosystem</span></div>
+        <div class="stat reveal" style="--d:.24s"><span class="stat__value"><span data-count="1200" data-format="comma">1,200</span>+</span><span class="stat__label">Automated backend tests on one platform</span></div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__grid">
+        <div>
+          <p class="eyebrow reveal">07 — FAQ</p>
+          <h2 class="section-title reveal" id="faq-title">Good <span class="muted">questions.</span></h2>
+          <p class="reveal">Can’t find what you’re looking for? <a class="link" href="#contact">Get in touch</a>.</p>
+        </div>
+        <div class="accordion">
+          <details class="reveal">
+            <summary>What kind of roles are you looking for?</summary>
+            <div class="accordion__body"><p>Senior or lead mobile engineering roles where I can own architecture and delivery. I’m also open to well-scoped contract work on Flutter products.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Are you open to relocation?</summary>
+            <div class="accordion__body"><p>Yes. I’m currently based in Riyadh, Saudi Arabia, and open to relocating for the right opportunity, as well as remote or hybrid setups.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Do you only work on the mobile side?</summary>
+            <div class="accordion__body"><p>Flutter is my core, but I regularly design and build the Laravel APIs behind my apps: authentication, RBAC, queues, real-time events and payment settlement.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Which state management do you prefer?</summary>
+            <div class="accordion__body"><p>Riverpod is my default for new projects. I’m equally comfortable with Bloc/Cubit, Provider and GetX, and I pick whatever fits the team and the codebase.</p></div>
+          </details>
+          <details class="reveal">
+            <summary>Can you build apps for Arabic-speaking users?</summary>
+            <div class="accordion__body"><p>Yes. I’ve shipped full English/Arabic localization across apps and APIs, including RTL layouts and locale-aware responses for the Saudi market.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta" id="contact" aria-labelledby="cta-title">
+      <div class="cta__media" aria-hidden="true">
+        <!-- Lazy-loaded: only fetched when this section approaches the viewport -->
+        <video class="cta__video" data-lazy-video muted loop playsinline preload="none">
+          <source data-src="assets/video/cta.webm" type="video/webm">
+          <source data-src="assets/video/cta.mp4" type="video/mp4">
+        </video>
+      </div>
+      <div class="cta__overlay" aria-hidden="true"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="container cta__inner">
+        <p class="eyebrow eyebrow--center reveal">Let’s build</p>
+        <h2 class="cta__title reveal" id="cta-title">Have a product in mind?<br><em class="accent">Let’s ship it.</em></h2>
+        <p class="cta__lead reveal">Hiring for a senior Flutter role, or need someone to architect your next app? I usually reply within a day.</p>
+        <div class="cta__actions reveal">
+          <a href="mailto:sulemanabrar.dev@gmail.com" class="btn btn--light btn--lg">
+            sulemanabrar.dev@gmail.com
+            <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="assets/docs/Suleman-Abrar-CV.pdf" class="btn btn--accent btn--lg" download>Download CV</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#top" class="logo" aria-label="Back to top">
+            <span class="logo__mark" aria-hidden="true">SA</span>
+            <span class="logo__text">Suleman Abrar</span>
+          </a>
+          <p>Senior Flutter Developer and mobile application architect, based in Riyadh.</p>
+        </div>
+        <nav class="footer__col" aria-label="Footer">
+          <h3>Navigate</h3>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+        </nav>
+        <div class="footer__col">
+          <h3>Connect</h3>
+          <a href="https://github.com/sulemanabrar" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/sulemanabrar" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="mailto:sulemanabrar.dev@gmail.com">Email</a>
+          <a href="assets/docs/Suleman-Abrar-CV.pdf" download>Download CV</a>
+        </div>
+      </div>
+      <p class="footer__word" aria-hidden="true">Suleman<span class="accent">.</span></p>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Suleman Abrar. All rights reserved.</span>
+        <a href="#top" class="to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
