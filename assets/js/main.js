@@ -16,12 +16,14 @@
     if (!nav) return;
     let lastY = window.scrollY;
     let ticking = false;
+    // Phones and tablets: the bar holds the only menu button, so it never hides there
+    const desktop = window.matchMedia('(min-width: 960px)');
 
     const update = () => {
       const y = window.scrollY;
       nav.classList.toggle('is-scrolled', y > 24);
       const menuOpen = document.body.classList.contains('menu-open');
-      nav.classList.toggle('is-hidden', !menuOpen && y > 600 && y > lastY + 4);
+      nav.classList.toggle('is-hidden', desktop.matches && !menuOpen && y > 600 && y > lastY + 4);
       if (y < lastY - 4 || y < 600) nav.classList.remove('is-hidden');
       lastY = y;
       ticking = false;

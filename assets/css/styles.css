@@ -60,7 +60,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: var(--gutter); }
 .accent { color: var(--accent); font-style: normal; }
 .muted { color: var(--text-3); }
-.link { color: var(--accent); border-bottom: 1px solid currentColor; }
+.link { display: inline-block; white-space: nowrap; color: var(--accent); border-bottom: 1px solid currentColor; }
 
 .skip-link {
   position: fixed; top: -100px; inset-inline-start: 1rem; z-index: 200;
@@ -585,7 +585,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
     linear-gradient(currentColor, currentColor) center / 1.5px 12px no-repeat;
   transition: transform .5s var(--ease), background-color .3s, color .3s, border-color .3s;
 }
-.accordion summary:hover { color: var(--accent); }
+.accordion summary { -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+@media (hover: hover) { .accordion summary:hover { color: var(--accent); } }
+.accordion details[open] summary { color: var(--accent); }
 .accordion details[open] summary::after { transform: rotate(135deg); background-color: var(--accent-strong); color: #06120B; border-color: var(--accent); }
 .accordion__body { padding-block: 0 1.75rem; padding-inline: 0 3.5rem; }
 .accordion details[open] .accordion__body { animation: faqIn .5s var(--ease); }
