@@ -8,6 +8,7 @@
   const $ = (sel, ctx = document) => ctx.querySelector(sel);
   const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const t = (key, fallback) => (window.i18n ? window.i18n.t(key, fallback) : fallback);
 
   /* ---------- Sticky nav: background on scroll, hide on scroll down ---------- */
   function initNav() {
@@ -49,9 +50,16 @@
     const menu = $('[data-mobile-menu]');
     if (!burger || !menu) return;
 
+    const setLabel = () => {
+      const open = burger.getAttribute('aria-expanded') === 'true';
+      burger.setAttribute('aria-label', open ? t('menu.close', 'Close menu') : t('menu.open', 'Open menu'));
+    };
+    document.addEventListener('langchange', setLabel);
+    setLabel();
+
     const setOpen = open => {
       burger.setAttribute('aria-expanded', String(open));
-      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      setLabel();
       document.body.classList.toggle('menu-open', open);
       if (open) {
         menu.hidden = false;
@@ -73,34 +81,49 @@
   }
 
   /* ---------- Split headline into words for the reveal ---------- */
+  function splitText(el) {
+    let w = 0;
+    const walk = node => {
+      Array.from(node.childNodes).forEach(child => {
+        if (child.nodeType === Node.TEXT_NODE) {
+          const parts = child.textContent.split(/(\s+)/);
+          const frag = document.createDocumentFragment();
+          parts.forEach(part => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            const outer = document.createElement('span');
+            outer.className = 'word';
+            const inner = document.createElement('span');
+            inner.style.setProperty('--w', w++);
+            inner.textContent = part;
+            outer.appendChild(inner);
+            frag.appendChild(outer);
+          });
+          child.replaceWith(frag);
+        } else if (child.nodeType === Node.ELEMENT_NODE && child.tagName !== 'BR') {
+          walk(child);
+        }
+      });
+    };
+    el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
+    walk(el);
+    $$('.word', el).forEach(word => word.setAttribute('aria-hidden', 'true'));
+  }
+
   function initSplitText() {
-    $$('[data-split]').forEach(el => {
-      let w = 0;
-      const walk = node => {
-        Array.from(node.childNodes).forEach(child => {
-          if (child.nodeType === Node.TEXT_NODE) {
-            const parts = child.textContent.split(/(\s+)/);
-            const frag = document.createDocumentFragment();
-            parts.forEach(part => {
-              if (!part) return;
-              if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
-              const outer = document.createElement('span');
-              outer.className = 'word';
-              const inner = document.createElement('span');
-              inner.style.setProperty('--w', w++);
-              inner.textContent = part;
-              outer.appendChild(inner);
-              frag.appendChild(outer);
-            });
-            child.replaceWith(frag);
-          } else if (child.nodeType === Node.ELEMENT_NODE && child.tagName !== 'BR') {
-            walk(child);
-          }
-        });
-      };
-      el.setAttribute('aria-label', el.textContent.replace(/\s+/g, ' ').trim());
-      walk(el);
-      $$('.word', el).forEach(word => word.setAttribute('aria-hidden', 'true'));
+    $$('[data-split]').forEach(splitText);
+
+    // i18n swaps the headline back to plain markup: split it again and replay the reveal
+    document.addEventListener('langchange', () => {
+      $$('[data-split]').forEach(el => {
+        const wasVisible = el.classList.contains('is-visible');
+        el.classList.remove('is-visible');
+        splitText(el);
+        if (wasVisible || reducedMotion) {
+          void el.offsetWidth; // restart the word transition
+          el.classList.add('is-visible');
+        }
+      });
     });
   }
 
@@ -220,7 +243,7 @@
             - nx * h * 0.35;
           x === -step ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
         }
-        ctx.strokeStyle = `rgba(184, 245, 0, ${alpha.toFixed(3)})`;
+        ctx.strokeStyle = `rgba(76,196,109, ${alpha.toFixed(3)})`;
         ctx.lineWidth = 1;
         ctx.stroke();
       }

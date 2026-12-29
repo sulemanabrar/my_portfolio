@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" preserveAspectRatio="xMidYMid slice">
   <defs>
     <radialGradient id="g1" cx="78%" cy="18%" r="60%">
-      <stop offset="0" stop-color="#B8F500" stop-opacity=".22"/>
-      <stop offset=".45" stop-color="#B8F500" stop-opacity=".05"/>
-      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+      <stop offset="0" stop-color="#4CC46D" stop-opacity=".22"/>
+      <stop offset=".45" stop-color="#4CC46D" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#050C08" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="g2" cx="12%" cy="95%" r="55%">
-      <stop offset="0" stop-color="#B8F500" stop-opacity=".10"/>
-      <stop offset="1" stop-color="#050505" stop-opacity="0"/>
+      <stop offset="0" stop-color="#4CC46D" stop-opacity=".10"/>
+      <stop offset="1" stop-color="#050C08" stop-opacity="0"/>
     </radialGradient>
   </defs>
-  <rect width="1920" height="1080" fill="#050505"/>
+  <rect width="1920" height="1080" fill="#050C08"/>
   <rect width="1920" height="1080" fill="url(#g1)"/>
   <rect width="1920" height="1080" fill="url(#g2)"/>
-  <g fill="none" stroke="#B8F500" stroke-opacity=".10">
+  <g fill="none" stroke="#4CC46D" stroke-opacity=".10">
     <path d="M0 820 C 420 700, 760 860, 1180 600 S 1700 380, 1920 300"/>
     <path d="M0 860 C 420 740, 760 900, 1180 640 S 1700 420, 1920 340"/>
     <path d="M0 900 C 420 780, 760 940, 1180 680 S 1700 460, 1920 380"/>
