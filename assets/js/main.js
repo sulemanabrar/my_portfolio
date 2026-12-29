@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Portfolio — interactions
+   Portfolio: interactions
    Small, independent modules. Each one is a no-op when its markup is missing.
    ========================================================================== */
 (() => {
