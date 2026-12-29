@@ -170,6 +170,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   display: flex; align-items: center;
   opacity: 0; transition: opacity .45s var(--ease);
 }
+/* display: flex above beats the hidden attribute; without this the closed menu invisibly covers the page and swallows taps */
+.mobile-menu[hidden] { display: none; }
+.mobile-menu:not(.is-open) { pointer-events: none; }
 .mobile-menu.is-open { opacity: 1; }
 .mobile-menu__inner { display: flex; flex-direction: column; gap: .35rem; padding-top: var(--nav-h); }
 .mobile-menu__inner a:not(.btn) {
