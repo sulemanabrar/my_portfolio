@@ -90,6 +90,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 }
 .btn:hover::after { transform: translateX(120%); }
 .btn:hover { transform: translateY(-2px); }
+/* Touch screens keep :hover after a tap, which left buttons shifted */
+@media (hover: none) { .btn:hover { transform: none; } .btn:hover::after { transform: translateX(-120%); } }
 .btn:active { transform: translateY(0) scale(.98); }
 .btn__icon { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .4s var(--ease); }
 .btn:hover .btn__icon { transform: translateX(4px); }
@@ -129,7 +131,9 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   transition: transform .5s var(--ease);
 }
 .logo:hover .logo__mark { transform: rotate(-8deg) scale(1.05); }
-.logo__text { font-size: 1.05rem; }
+.logo__text { font-size: 1.05rem; white-space: nowrap; }
+.logo__mark { flex-shrink: 0; }
+@media (max-width: 359px) { .logo { gap: .5rem; } .logo__text { font-size: .95rem; } .nav__inner { gap: .6rem; } .nav__actions { gap: .5rem; } }
 
 .nav__links { display: none; gap: .25rem; padding: .35rem; border-radius: 999px; border: 1px solid var(--border); background: rgba(13,24,17,.45); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
 .nav__links a {
@@ -263,9 +267,19 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (min-width: 960px) {
   .hero__bottom { grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 3rem; }
 }
-@media (max-width: 479px) {
-  .hero__ctas .btn { flex: 1 1 100%; }
+/* Phones: photo beside the pill, buttons side by side, so both buttons fit on the first screen */
+@media (max-width: 599px) {
+  .hero { justify-content: center; padding-top: calc(var(--nav-h) + 1rem); }
+  .hero__content { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 1.1rem; align-items: center; padding-bottom: 5rem; }
+  .hero__content > .hero__portrait { width: 96px; margin: 0 0 1.35rem; }
+  .hero__content > .pill { justify-self: start; margin: 0 0 1.35rem; font-size: .8rem; line-height: 1.4; }
+  .hero__content > .pill .pill__dot { flex-shrink: 0; }
+  .hero__content > .hero__title, .hero__content > .hero__bottom { grid-column: 1 / -1; }
+  .hero__bottom { margin-top: 1.25rem; gap: 1.5rem; }
+  .hero__ctas { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .hero__ctas .btn { min-height: 52px; padding: .8rem .75rem; font-size: .95rem; gap: .45rem; }
 }
+@media (max-width: 359px) { .hero__ctas .btn__icon { display: none; } }
 
 .hero__meta {
   position: absolute; left: 0; right: 0; bottom: 1.6rem;
@@ -598,7 +612,8 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .cta__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .85rem; margin-top: 2.5rem; max-width: 100%; }
 @media (max-width: 479px) {
   .cta__actions { width: 100%; }
-  .cta__actions .btn { flex: 1 1 100%; font-size: .92rem; padding-inline: 1.1rem; }
+  .cta__actions { gap: .75rem; }
+  .cta__actions .btn { flex: 1 1 100%; min-height: 52px; font-size: .95rem; padding: .8rem 1rem; }
 }
 
 /* ==========================================================================
