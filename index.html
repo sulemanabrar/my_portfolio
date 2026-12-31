@@ -10,16 +10,25 @@
   <meta name="color-scheme" content="dark">
   <meta name="robots" content="index, follow">
 
+  <link rel="canonical" href="https://www.sulemanabrar.com/">
+
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Suleman Abrar | Senior Flutter Developer">
   <meta property="og:description" content="Mobile products that scale. Flutter, Clean Architecture, real-time systems and full-stack delivery.">
-  <meta property="og:image" content="assets/img/og-image.svg">
+  <meta property="og:url" content="https://www.sulemanabrar.com/">
+  <meta property="og:site_name" content="Suleman Abrar">
+  <meta property="og:image" content="https://www.sulemanabrar.com/assets/img/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Suleman Abrar, Senior Flutter Developer">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="ar_SA">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Suleman Abrar | Senior Flutter Developer">
   <meta name="twitter:description" content="Mobile products that scale. Flutter, Clean Architecture, real-time systems and full-stack delivery.">
+  <meta name="twitter:image" content="https://www.sulemanabrar.com/assets/img/og-image.png">
 
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
@@ -29,7 +38,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&family=Cairo:wght@600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
 
   <link rel="preload" as="image" href="assets/img/hero-poster.svg">
-  <link rel="stylesheet" href="assets/css/styles.css?v=4">
+  <link rel="stylesheet" href="assets/css/styles.css?v=5">
 
   <!-- Enable JS-only animation states and pick the language before first paint -->
   <script>
@@ -52,17 +61,68 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Suleman Abrar",
-    "jobTitle": "Senior Flutter Developer",
-    "address": { "@type": "PostalAddress", "addressLocality": "Riyadh", "addressCountry": "SA" },
-    "email": "mailto:sulemanabrar.dev@gmail.com",
-    "sameAs": [
-      "https://github.com/sulemanabrar",
-      "https://www.linkedin.com/in/sulemanabrar"
-    ],
-    "knowsLanguage": ["en", "ar"],
-    "knowsAbout": ["Flutter", "Dart", "Riverpod", "Bloc", "Clean Architecture", "Laravel", "Firebase", "Mobile Architecture"]
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://www.sulemanabrar.com/#website",
+        "url": "https://www.sulemanabrar.com/",
+        "name": "Suleman Abrar",
+        "inLanguage": [
+          "en",
+          "ar"
+        ],
+        "publisher": {
+          "@id": "https://www.sulemanabrar.com/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://www.sulemanabrar.com/#page",
+        "url": "https://www.sulemanabrar.com/",
+        "name": "Suleman Abrar | Senior Flutter Developer & Mobile Architect",
+        "isPartOf": {
+          "@id": "https://www.sulemanabrar.com/#website"
+        },
+        "mainEntity": {
+          "@id": "https://www.sulemanabrar.com/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.sulemanabrar.com/#person",
+        "name": "Suleman Abrar",
+        "givenName": "Suleman",
+        "familyName": "Abrar",
+        "alternateName": "سليمان أبرار",
+        "url": "https://www.sulemanabrar.com/",
+        "image": "https://www.sulemanabrar.com/assets/img/suleman.webp",
+        "jobTitle": "Senior Flutter Developer",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Riyadh",
+          "addressCountry": "SA"
+        },
+        "email": "mailto:sulemanabrar.dev@gmail.com",
+        "sameAs": [
+          "https://github.com/sulemanabrar",
+          "https://www.linkedin.com/in/sulemanabrar"
+        ],
+        "knowsLanguage": [
+          "en",
+          "ar"
+        ],
+        "knowsAbout": [
+          "Flutter",
+          "Dart",
+          "Riverpod",
+          "Bloc",
+          "Clean Architecture",
+          "Laravel",
+          "Firebase",
+          "Mobile Architecture"
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -114,11 +174,6 @@
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero__media" data-parallax="0.25" aria-hidden="true">
         <canvas class="hero__canvas" data-flowfield></canvas>
-        <!-- Drop optimized hero.webm / hero.mp4 (≈ 1920×1080, < 4 MB, no audio) into assets/video/ -->
-        <video class="hero__video" data-hero-video autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.svg">
-          <source src="assets/video/hero.webm" type="video/webm">
-          <source src="assets/video/hero.mp4" type="video/mp4">
-        </video>
       </div>
       <div class="hero__overlay" aria-hidden="true"></div>
       <div class="hero__glow" aria-hidden="true"></div>
@@ -140,7 +195,7 @@
 
         <div class="hero__bottom">
           <p class="hero__lead reveal" style="--d:.55s" data-i18n="hero.lead">
-            I’m Suleman, a Senior Flutter Developer and mobile architect. I design, build and ship production apps for marketplaces, fintech and community platforms. Right now that’s a three-app laundry marketplace for Saudi Arabia, from the first pixel to the backend API.
+            I’m Suleman Abrar, a Senior Flutter Developer and mobile architect. I design, build and ship production apps for marketplaces, fintech and community platforms. Right now that’s a three-app laundry marketplace for Saudi Arabia, from the first pixel to the backend API.
           </p>
           <div class="hero__ctas reveal" style="--d:.7s">
             <a href="#work" class="btn btn--light btn--lg">
@@ -493,13 +548,6 @@
 
     <!-- ============ CTA ============ -->
     <section class="cta" id="contact" aria-labelledby="cta-title">
-      <div class="cta__media" aria-hidden="true">
-        <!-- Lazy-loaded: only fetched when this section approaches the viewport -->
-        <video class="cta__video" data-lazy-video muted loop playsinline preload="none">
-          <source data-src="assets/video/cta.webm" type="video/webm">
-          <source data-src="assets/video/cta.mp4" type="video/mp4">
-        </video>
-      </div>
       <div class="cta__overlay" aria-hidden="true"></div>
       <div class="grain" aria-hidden="true"></div>
       <div class="container cta__inner">
@@ -512,6 +560,7 @@
             <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
           </a>
           <a href="assets/docs/Suleman-Abrar-CV.pdf" class="btn btn--accent btn--lg" download data-i18n="cv" data-i18n-attr="href:cv.file">Download CV</a>
+          <a href="https://www.linkedin.com/in/sulemanabrar" class="btn btn--ghost btn--lg" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -551,7 +600,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/i18n.js?v=4" defer></script>
-  <script src="assets/js/main.js?v=4" defer></script>
+  <script src="assets/js/i18n.js?v=5" defer></script>
+  <script src="assets/js/main.js?v=5" defer></script>
 </body>
 </html>

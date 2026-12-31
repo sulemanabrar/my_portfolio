@@ -172,47 +172,7 @@
     }, { passive: true });
   }
 
-  /* ---------- Hero video: fade in when playable, fall back gracefully ---------- */
-  function initHeroVideo() {
-    const video = $('[data-hero-video]');
-    if (!video) return;
-    const conn = navigator.connection;
-    const saveData = conn && (conn.saveData || /2g/.test(conn.effectiveType || ''));
-    if (reducedMotion || saveData) { video.remove(); return; }
-
-    const ready = () => video.classList.add('is-ready');
-    const fail = () => video.remove(); // canvas + poster remain visible
-    video.addEventListener('playing', ready, { once: true });
-    const sources = $$('source', video);
-    if (sources.length) sources[sources.length - 1].addEventListener('error', fail);
-    video.addEventListener('error', fail);
-    const p = video.play();
-    if (p && p.catch) p.catch(() => { /* autoplay blocked: poster + canvas stay */ });
-  }
-
-  /* ---------- Lazy-load below-the-fold videos ---------- */
-  function initLazyVideos() {
-    const videos = $$('video[data-lazy-video]');
-    if (!videos.length || reducedMotion) return;
-    const load = video => {
-      const sources = $$('source[data-src]', video);
-      sources.forEach(s => { s.src = s.dataset.src; s.removeAttribute('data-src'); });
-      if (sources.length) sources[sources.length - 1].addEventListener('error', () => video.remove());
-      video.addEventListener('playing', () => video.classList.add('is-ready'), { once: true });
-      video.load();
-      const p = video.play();
-      if (p && p.catch) p.catch(() => {});
-    };
-    if (!('IntersectionObserver' in window)) { videos.forEach(load); return; }
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) { load(entry.target); io.unobserve(entry.target); }
-      });
-    }, { rootMargin: '300px 0px' });
-    videos.forEach(v => io.observe(v));
-  }
-
-  /* ---------- Animated flow-field background (video fallback & texture) ---------- */
+  /* ---------- Animated flow-field background ---------- */
   function initFlowField() {
     const canvas = $('[data-flowfield]');
     if (!canvas || !canvas.getContext) return;
@@ -334,8 +294,6 @@
   initMobileMenu();
   initReveal();
   initParallax();
-  initHeroVideo();
-  initLazyVideos();
   initFlowField();
   initCounters();
   initCardGlow();
